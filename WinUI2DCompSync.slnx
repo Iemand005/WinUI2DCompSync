@@ -5,12 +5,12 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="UWPSample/UWPSample.vcxproj">
+  <Project Path="UWPSample/UWPSample.vcxproj" Id="5397535a-2482-463b-af88-9aee25270f07">
     <Deploy Solution="*|ARM64" />
     <Deploy Solution="*|x64" />
     <Deploy Solution="*|x86" />
   </Project>
-  <Project Path="Win32XamlIslands/Win32XamlIslands.vcxproj">
+  <Project Path="Win32XamlIslands/Win32XamlIslands.vcxproj" Id="88403983-06f8-4129-9182-0394fc7dd5a2">
     <Platform Solution="*|ARM" Project="x64" />
     <Platform Solution="*|ARM64" Project="x64" />
   </Project>

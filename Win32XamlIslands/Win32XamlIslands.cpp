@@ -4,6 +4,15 @@
 #include "framework.h"
 #include "Win32XamlIslands.h"
 
+#include <winrt/base.h>
+#include <winrt/Microsoft.UI.Xaml.Hosting.h>
+#include <winrt/Microsoft.UI.Xaml.Controls.h>
+
+using namespace winrt;
+using namespace Microsoft::UI::Xaml;
+using namespace Microsoft::UI::Xaml::Controls;
+using namespace Microsoft::UI::Xaml::Hosting;
+
 #define MAX_LOADSTRING 100
 
 // Global Variables:
