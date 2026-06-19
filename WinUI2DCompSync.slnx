@@ -5,6 +5,7 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
+  <Project Path="RuntimeComponent/RuntimeComponent.vcxproj" Id="81fd5445-d330-4148-86ac-711346bd596a" />
   <Project Path="UWPSample/UWPSample.vcxproj" Id="5397535a-2482-463b-af88-9aee25270f07">
     <Deploy Solution="*|ARM64" />
     <Deploy Solution="*|x64" />
