@@ -9,6 +9,8 @@
 #include <winrt/Windows.UI.Xaml.h>
 #include <winrt/Windows.UI.Xaml.Hosting.h>
 
+#include "winrt/UWPSample.h"
+
 #include <windows.ui.xaml.hosting.desktopwindowxamlsource.h>
 
 
