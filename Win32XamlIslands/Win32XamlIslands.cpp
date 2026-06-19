@@ -9,6 +9,12 @@
 #include <winrt/Windows.UI.Xaml.h>
 #include <winrt/Windows.UI.Xaml.Hosting.h>
 
+#include <windows.ui.xaml.hosting.desktopwindowxamlsource.h>
+
+
+using namespace winrt;
+using namespace Windows::UI::Xaml::Hosting;
+
 #define MAX_LOADSTRING 100
 
 // Global Variables:
